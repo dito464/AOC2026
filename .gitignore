@@ -1,0 +1,4 @@
+﻿Day1/.vs
+**/x64
+**/input.txt
+**/*.vcxproj.user
